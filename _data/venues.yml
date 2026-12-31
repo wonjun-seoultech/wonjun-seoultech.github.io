@@ -1,0 +1,14 @@
+"AAAI":
+  url: https://aaai.org/conference/aaai/
+  color: "#1f4e9c"
+
+"ACCV":
+  url: https://accv2026.org/
+  color: "#0f766e"
+
+"ICCAD":
+  url: https://iccad.com/
+  color: "#b45309"
+
+"Preprint":
+  color: "#6b7280"

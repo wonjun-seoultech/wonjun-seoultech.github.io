@@ -1,0 +1,54 @@
+cv:
+  name: Wonjun Hwang
+  label: M.S. Student
+  email: wonjun@seoultech.ac.kr
+  location: Seoul, South Korea
+  image: ""
+  summary: M.S. student at SeoulTech working on efficient multimodal LLMs (visual token pruning) and low-bit LLM quantization.
+
+  social_networks:
+    - network: GitHub
+      username: wonjun-seoultech
+
+  sections:
+    Education:
+      - institution: Seoul National University of Science and Technology (SeoulTech)
+        location: Seoul, South Korea
+        url: https://www.seoultech.ac.kr/
+        area: Electrical and Information Engineering
+        studyType: M.S.
+        end_date: present
+        highlights:
+          - "Advisor: Prof. Hyun Kim (IDSL)"
+
+    Publications:
+      - title: "Q-Cover: Query-Axis Coverage Optimization for Visual Evidence Retention in MLLM Token Pruning"
+        authors:
+          - Wonjun Hwang
+          - NamJoon Kim
+          - Hyun Kim
+        publisher: AAAI Conference on Artificial Intelligence (AAAI)
+        releaseDate: 2027-02-01
+        url: https://github.com/IDSL-SeoulTech/Q-Cover
+
+      - title: "SHEAR: Semantic Hierarchical Elimination to Alleviate Retrieval-induced Redundancy in Multimodal RAG"
+        authors:
+          - Wonjun Hwang
+          - Seungil Lee
+          - Hyun Kim
+        publisher: Asian Conference on Computer Vision (ACCV)
+        releaseDate: 2026-12-01
+
+    Awards:
+      - title: Best Paper Award
+        date: 2026-11-01
+        awarder: IEIE Fall Conference 2026
+        summary: Awarded for a paper on LLM quantization error compensation with adaptive rank allocation.
+
+    Skills:
+      - name: Research
+        icon: fa-solid fa-hashtag
+        keywords: "Visual token pruning, Multimodal RAG, Post-training quantization, Low-bit LLMs"
+      - name: Tools
+        icon: fa-solid fa-hashtag
+        keywords: "Python, PyTorch, Hugging Face Transformers"
